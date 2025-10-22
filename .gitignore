@@ -1,0 +1,57 @@
+# 编译输出
+build/
+Debug/
+Release/
+*.o
+*.obj
+*.d
+*.elf
+*.bin
+*.hex
+*.map
+*.lst
+*.lss
+*.sym
+*.a
+*.lib
+
+# Python编译文件
+*.pyc
+__pycache__/
+*.py[cod]
+
+# RT-Thread Studio配置
+.settings/
+.cproject
+.project
+.metadata/
+
+# IDE配置
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 临时文件
+*.tmp
+*.bak
+*.log
+
+# Keil/MDK
+*.uvguix.*
+*.uvoptx
+*.uvprojx.bak
+
+# GCC
+*.su
+*.i
+*.s
+
+# 其他
+cconfig.h
